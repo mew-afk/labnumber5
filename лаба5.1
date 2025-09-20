@@ -1,0 +1,25 @@
+﻿Console.WriteLine("Введи четыре натуральных числа. Постарайся, чтобы выполнялось условие: a<=b<=c<=b.");
+Console.WriteLine("a =");
+int a = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("b =");
+int b = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("c =");
+int c = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("d =");
+int d = Convert.ToInt32(Console.ReadLine());
+if (a > b || b > c || c > d)
+{
+    Console.WriteLine("Ошибка! Браво! Ты нарушил условие, которое ДЛЯ ТЕБЯ прописали ВНАЧАЛЕ. Молодец, что сказать. Переделывай.");
+    return;
+}
+int s = 0;
+int i = c;
+while (i <= d)
+{
+    if (i % 2 != 0)
+    {
+        s++;
+    }
+    i++;
+}
+Console.WriteLine($"Количество нечетных чисел в диапазоне [{c};{d}] равняется {s}.");
